@@ -1,0 +1,39 @@
+{
+  "cars": {
+    "1": {
+      "votes": 3
+    },
+    "2": {
+      "votes": 2
+    },
+    "3": {
+      "votes": 0
+    },
+    "4": {
+      "votes": 0
+    },
+    "5": {
+      "votes": 0
+    },
+    "6": {
+      "votes": 0
+    },
+    "7": {
+      "votes": 0
+    },
+    "8": {
+      "votes": 0
+    },
+    "9": {
+      "votes": 1
+    }
+  },
+  "voters": [
+    "adem@gmail.com",
+    "haythem@gmail.com",
+    "a@gm.com",
+    "azss@dad.sfo",
+    "a@a.com",
+    "g"
+  ]
+}
